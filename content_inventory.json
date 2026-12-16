@@ -1,0 +1,26 @@
+{
+  "research": [
+    "Undergraduate thesis",
+    "DFT/Quantum ESPRESSO workflows",
+    "Research notes",
+    "Selected papers"
+  ],
+  "quantum": [
+    "Qiskit projects",
+    "Quantum algorithms",
+    "IBM Quantum experiments"
+  ],
+  "engineering": [
+    "Line following robot",
+    "ESP32/sensor systems",
+    "MATLAB/Simulink",
+    "Solar MPPT",
+    "DC microgrid"
+  ],
+  "academic_archive": [
+    "Lab reports",
+    "Presentations",
+    "Certificates",
+    "Coursework"
+  ]
+}
